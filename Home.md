@@ -15,4 +15,4 @@ This wiki is a light rework of the content that is already available in the repo
 - License
 
 [0]: https://github.com/jhuckaby/Cronicle
-[1]: /intro
+[1]: ./intro
