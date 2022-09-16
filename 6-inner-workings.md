@@ -1,8 +1,3 @@
----
-title: Inner Workings
-sidebar_position: 6
----
-
 - [Cron Noncompliance](#cron-noncompliance)
 - [Storage](#storage)
 - [Logs](#logs)

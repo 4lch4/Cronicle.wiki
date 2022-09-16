@@ -1,8 +1,3 @@
----
-title: Configuration
-sidebar_position: 2
----
-
 - [Basics](#basics)
   - [base_app_url](#base_app_url)
   - [email_from](#email_from)

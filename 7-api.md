@@ -1,8 +1,3 @@
----
-title: API Reference
-sidebar_position: 7
----
-
 - [JSON REST API](#json-rest-api)
   - [Redirects](#redirects)
 - [API Keys](#api-keys)

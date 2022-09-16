@@ -1,8 +1,3 @@
----
-title: Plugins
-sidebar_position: 4
----
-
 - [Writing Plugins](#writing-plugins)
   - [JSON Input](#json-input)
   - [JSON Output](#json-output)

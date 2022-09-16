@@ -1,8 +1,3 @@
----
-title: Setup
-sidebar_position: 1
----
-
 - [Single Server](#single-server)
 - [Single Primary with Workers](#single-primary-with-workers)
 - [Multi-Server Cluster](#multi-server-cluster)

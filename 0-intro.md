@@ -1,8 +1,3 @@
----
-title: Intro
-sidebar_position: 0
----
-
 - [Features at a Glance](#features-at-a-glance)
 - [Glossary](#glossary)
 - [Installation](#installation)

@@ -1,8 +1,3 @@
----
-title: Web UI
-sidebar_position: 3
----
-
 - [Home Tab](#home-tab)
   - [General Stats](#general-stats)
   - [Active Jobs](#active-jobs)

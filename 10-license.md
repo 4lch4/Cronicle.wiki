@@ -1,8 +1,3 @@
----
-title: License
-sidebar_position: 10
----
-
 The MIT License (MIT)
 
 Copyright (c) 2015 - 2022 Joseph Huckaby

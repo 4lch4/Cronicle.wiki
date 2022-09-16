@@ -1,8 +1,3 @@
----
-title: Command Line
-sidebar_position: 5
----
-
 - [Starting and Stopping](#starting-and-stopping)
 - [Environment Variables](#environment-variables)
 - [Storage Maintenance](#storage-maintenance)

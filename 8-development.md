@@ -1,8 +1,3 @@
----
-title: Development
-sidebar_position: 8
----
-
 - [Installing Dev Tools](#installing-dev-tools)
 - [Manual Installation](#manual-installation)
 - [Starting in Debug Mode](#starting-in-debug-mode)
